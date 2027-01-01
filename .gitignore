@@ -1,0 +1,7 @@
+build/
+*.o
+
+# executables already built next to the source
+gy30
+gy30_1
+as7341_id
